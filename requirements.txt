@@ -1,0 +1,27 @@
+# UEFI Framework — pip requirements
+# Install with: pip install -r requirements.txt
+
+yfinance>=0.2.36
+ta>=0.10.2
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+optuna>=3.4.0
+statsmodels>=0.14.0
+arch>=6.3.0
+scipy>=1.11.0
+torch>=2.1.0
+shap>=0.44.0
+matplotlib>=3.7.0
+plotly>=5.18.0
+pyarrow>=14.0.0    # parquet support
+
+# Optional — intraday APIs
+# kiteconnect>=4.2.0
+# truedata-ws>=2.0.0
+
+# Optional — advanced Transformers
+# pytorch-forecasting>=1.0.0
+# pytorch-lightning>=2.0.0
